@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamingHub Reviews</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for a sleeker dark mode feel */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212; /* A slightly softer black */
+            color: #e0e0e0;
+        }
+        .nav-link {
+            transition: color 0.3s ease, background-color 0.3s ease;
+        }
+        .nav-link.active {
+            color: #ffffff;
+            background-color: #373737;
+        }
+        .card {
+            background-color: #1e1e1e;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #2d2d2d;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+        }
+        .btn-primary {
+            background-color: #6d28d9; /* Violet */
+            transition: background-color 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #5b21b6;
+        }
+        .form-input {
+            background-color: #2d2d2d;
+            border: 1px solid #4a4a4a;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #6d28d9;
+            box-shadow: 0 0 0 2px rgba(109, 40, 217, 0.5);
+        }
+        /* Simple animation for page content */
+        .page-content {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header and Navigation -->
+    <header class="bg-[#1e1e1e] border-b border-[#2d2d2d] sticky top-0 z-10">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-white">
+                Gaming<span class="text-violet-500">Hub</span>
+            </h1>
+            <div class="flex items-center space-x-2 md:space-x-4">
+                <a href="#home" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium active">Home</a>
+                <a href="#about" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">About</a>
+                <a href="#contact" class="nav-link text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container mx-auto p-6 md:p-8">
+
+        <!-- Home Page Section -->
+        <section id="home" class="page-content">
+            <h2 class="text-3xl font-bold text-white mb-6">Latest Reviews</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Game Card 1 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/1e1e1e/ffffff?text=CyberPunk+2077" alt="Game 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-white">CyberPunk 2077: Phantom Liberty</h3>
+                        <div class="flex items-center mb-4">
+                            <span class="text-yellow-400">★★★★☆</span>
+                            <span class="ml-2 text-sm text-gray-400">4/5</span>
+                        </div>
+                        <p class="text-gray-300 text-base">
+                            An incredible comeback story. The expansion adds a gripping spy-thriller narrative and overhauls core mechanics, making Night City more immersive than ever.
+                        </p>
+                    </div>
+                </div>
+                <!-- Game Card 2 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/1e1e1e/ffffff?text=Elden+Ring" alt="Game 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-white">Elden Ring</h3>
+                         <div class="flex items-center mb-4">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="ml-2 text-sm text-gray-400">5/5</span>
+                        </div>
+                        <p class="text-gray-300 text-base">
+                            A masterpiece of open-world design. FromSoftware has crafted a breathtaking world that's both challenging and rewarding, setting a new standard for the genre.
+                        </p>
+                    </div>
+                </div>
+                <!-- Game Card 3 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/1e1e1e/ffffff?text=Baldur's+Gate+3" alt="Game 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-white">Baldur's Gate 3</h3>
+                         <div class="flex items-center mb-4">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="ml-2 text-sm text-gray-400">5/5</span>
+                        </div>
+                        <p class="text-gray-300 text-base">
+                            The pinnacle of CRPGs. Larian Studios delivers unparalleled player freedom, deep storytelling, and complex characters in this unforgettable adventure.
+                        </p>
+                    </div>
+                </div>
+                <!-- Game Card 4 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/1e1e1e/ffffff?text=Alan+Wake+2" alt="Game 4" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-white">Alan Wake 2</h3>
+                         <div class="flex items-center mb-4">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="ml-2 text-sm text-gray-400">5/5</span>
+                        </div>
+                        <p class="text-gray-300 text-base">
+                           A stunning achievement in survival horror. Alan Wake 2 masterfully blends two campaigns into a surreal narrative that will haunt you long after you finish.
+                        </p>
+                    </div>
+                </div>
+                <!-- Game Card 5 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/1e1e1e/ffffff?text=Helldivers+2" alt="Game 5" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-white">Helldivers 2</h3>
+                         <div class="flex items-center mb-4">
+                            <span class="text-yellow-400">★★★★☆</span>
+                            <span class="ml-2 text-sm text-gray-400">4/5</span>
+                        </div>
+                        <p class="text-gray-300 text-base">
+                            Chaotic, hilarious, and intensely satisfying. This co-op shooter excels at creating moments of both victory and hilarious failure. For Managed Democracy!
+                        </p>
+                    </div>
+                </div>
+                <!-- Game Card 6 -->
+                <div class="card rounded-lg overflow-hidden shadow-lg">
+                    <img src="https://placehold.co/600x400/1e1e1e/ffffff?text=Zelda:+TotK" alt="Game 6" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-xl mb-2 text-white">Zelda: Tears of the Kingdom</h3>
+                         <div class="flex items-center mb-4">
+                            <span class="text-yellow-400">★★★★★</span>
+                            <span class="ml-2 text-sm text-gray-400">5/5</span>
+                        </div>
+                        <p class="text-gray-300 text-base">
+                           This sequel introduces incredible new mechanics that unleash player creativity in ways never seen before. A truly monumental game.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page Section (hidden by default) -->
+        <section id="about" class="page-content hidden">
+            <div class="card p-8 max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-white mb-4">About GamingHub</h2>
+                <p class="text-gray-300 mb-4">
+                    GamingHub is a passion project created by gamers, for gamers. We believe in honest, straightforward reviews that get right to the point. Our mission is to help you discover your next favorite game without any fluff.
+                </p>
+                <p class="text-gray-300 mb-6">
+                    We cover everything from AAA blockbusters to indie gems. Our team spends countless hours playing and analyzing games to provide you with reviews you can trust. Thanks for stopping by!
+                </p>
+
+                <h3 class="text-xl font-bold text-white mb-2">Our Philosophy</h3>
+                <p class="text-gray-300 mb-4">
+                    We score games based on a simple principle: how much fun did we have? We don't get bogged down in technical jargon or pixel counting. A great game is one that respects your time, sparks your imagination, and leaves a lasting impression.
+                </p>
+                 <p class="text-gray-300">
+                    Whether it's a sprawling 100-hour RPG or a tight 2-hour indie experience, every game is judged on its own merits and its ability to deliver a compelling experience.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Page Section (hidden by default) -->
+        <section id="contact" class="page-content hidden">
+             <div class="card p-8 max-w-xl mx-auto">
+                <h2 class="text-3xl font-bold text-white mb-6 text-center">Contact Us</h2>
+                <form>
+                    <div class="mb-4">
+                        <label for="name" class="block text-gray-300 text-sm font-bold mb-2">Name</label>
+                        <input type="text" id="name" name="name" class="form-input w-full px-3 py-2 text-gray-300 rounded-md focus:outline-none" placeholder="Your Name">
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-gray-300 text-sm font-bold mb-2">Email</label>
+                        <input type="email" id="email" name="email" class="form-input w-full px-3 py-2 text-gray-300 rounded-md focus:outline-none" placeholder="your.email@example.com">
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block text-gray-300 text-sm font-bold mb-2">Message</label>
+                        <textarea id="message" name="message" rows="4" class="form-input w-full px-3 py-2 text-gray-300 rounded-md focus:outline-none" placeholder="Your message..."></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="btn-primary text-white font-bold py-2 px-6 rounded-lg focus:outline-none focus:shadow-outline">
+                            Send Message
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-[#1e1e1e] border-t border-[#2d2d2d] mt-12">
+        <div class="container mx-auto px-6 py-4 text-center text-gray-400">
+            <p>&copy; 2024 GamingHub Reviews. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page-content');
+
+            // Function to handle page switching
+            function showPage(pageId) {
+                pages.forEach(page => {
+                    if (page.id === pageId) {
+                        page.classList.remove('hidden');
+                    } else {
+                        page.classList.add('hidden');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    if (link.getAttribute('href') === `#${pageId}`) {
+                        link.classList.add('active');
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+            }
+
+            // Add click event listeners to nav links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(event) {
+                    event.preventDefault();
+                    const pageId = this.getAttribute('href').substring(1); // Get id from href (e.g., "home")
+                    showPage(pageId);
+                    window.scrollTo({ top: 0, behavior: 'smooth' }); // Scroll to top on page change
+                });
+            });
+
+            // Show initial page based on URL hash or default to 'home'
+            const initialPage = window.location.hash.substring(1) || 'home';
+            showPage(initialPage);
+        });
+    </script>
+</body>
+</html>
+
+
